@@ -1,3 +1,28 @@
+.site-header {
+  background: #1f2937;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+}
+
+.site-nav a {
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: #374151;
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  background: #4b5563;
+}
+
 .portfolio {
   width: min(100% - 40px, 900px);
   margin: 0 auto;
